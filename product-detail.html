@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Powerfrill — Product Details</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <main class="app">
+    <!-- Header -->
+    <div class="product-detail-header">
+      <div class="product-detail-container">
+        <div class="product-detail-nav">
+          <a href="product.html" class="back-link">
+            <svg class="back-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+            Back to Products
+          </a>
+          <div class="detail-label">
+            Product Details
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="product-detail-main">
+      <!-- Product Header -->
+      <div class="product-detail-info">
+        <h1 id="product-title" class="product-detail-title">
+          Solar Power Solutions
+        </h1>
+        <div class="product-detail-meta">
+          <div class="product-detail-company">
+            <h2 id="product-company" class="product-company-name">
+              Powerfrill Technologies
+            </h2>
+            <p id="product-location" class="product-location">Global</p>
+            <p id="product-category" class="product-category">Renewable Energy</p>
+          </div>
+          <div class="product-status">
+            <span id="product-status" class="status-badge">
+              Available
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Description -->
+      <div class="product-detail-section">
+        <h3 class="section-title">Overview</h3>
+        <p id="product-description" class="product-description">
+          Advanced photovoltaic systems designed to maximize energy efficiency and provide sustainable power solutions for residential and commercial applications. Our cutting-edge technology ensures optimal performance and long-term reliability.
+        </p>
+      </div>
+
+      <!-- Key Features -->
+      <div class="product-detail-section">
+        <h3 class="section-title">Key Features & Benefits</h3>
+        <div id="product-features" class="features-list">
+          <div class="feature-item">
+            <div class="feature-number">1</div>
+            <p>High-efficiency monocrystalline solar panels with 22%+ conversion rate</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">2</div>
+            <p>Advanced micro-inverter technology for optimal energy harvesting</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">3</div>
+            <p>Weather-resistant design with 25-year performance warranty</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">4</div>
+            <p>Smart monitoring system with real-time performance tracking</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-number">5</div>
+            <p>Easy installation with minimal roof penetration requirements</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technologies Used -->
+      <div class="product-detail-section">
+        <h3 class="section-title">Technologies & Specifications</h3>
+        <div id="product-technologies" class="technologies-list">
+          <span class="tech-tag">Monocrystalline Silicon</span>
+          <span class="tech-tag">Micro-inverters</span>
+          <span class="tech-tag">Smart Monitoring</span>
+          <span class="tech-tag">Weather Resistant</span>
+          <span class="tech-tag">Grid-tie Compatible</span>
+          <span class="tech-tag">25-Year Warranty</span>
+          <span class="tech-tag">UL Certified</span>
+          <span class="tech-tag">IEC Standards</span>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="product-detail-actions">
+        <a href="product.html" class="action-btn secondary">
+          <svg class="action-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+          Back to Products
+        </a>
+        <a href="contact.html" class="action-btn primary">
+          <svg class="action-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          Get Quote
+        </a>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <i class='bx bx-x bx-sm' id="close-sidebar"></i>
+      </div>
+      <ul class="sidebar-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Header for mobile -->
+    <header class="header">
+      <div class="header-left">
+        <img src="logo.png" alt="Logo" class="logo">
+        <span class="title">Powerfrill</span>
+      </div>
+      <div class="header-right">
+        <i class='bx bx-menu bx-md' id="menu-toggle"></i>
+      </div>
+    </header>
+  </main>
+
+  <div class="overlay-bg" id="overlay-bg"></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Product data
+    const products = {
+      'solar-power': {
+        title: 'Solar Power Solutions',
+        company: 'Powerfrill Technologies',
+        location: 'Global',
+        category: 'Renewable Energy',
+        status: 'Available',
+        description: 'Advanced photovoltaic systems designed to maximize energy efficiency and provide sustainable power solutions for residential and commercial applications. Our cutting-edge technology ensures optimal performance and long-term reliability.',
+        features: [
+          'High-efficiency monocrystalline solar panels with 22%+ conversion rate',
+          'Advanced micro-inverter technology for optimal energy harvesting',
+          'Weather-resistant design with 25-year performance warranty',
+          'Smart monitoring system with real-time performance tracking',
+          'Easy installation with minimal roof penetration requirements'
+        ],
+        technologies: [
+          'Monocrystalline Silicon', 'Micro-inverters', 'Smart Monitoring', 
+          'Weather Resistant', 'Grid-tie Compatible', '25-Year Warranty', 
+          'UL Certified', 'IEC Standards'
+        ]
+      },
+      'green-hydrogen': {
+        title: 'Green Hydrogen Systems',
+        company: 'Powerfrill Technologies',
+        location: 'Global',
+        category: 'Clean Energy',
+        status: 'Available',
+        description: 'Revolutionary hydrogen production technology using renewable energy sources to create clean, sustainable fuel for the future. Our systems provide efficient electrolysis with zero carbon emissions.',
+        features: [
+          'High-efficiency PEM electrolysis technology',
+          'Renewable energy integration for zero-carbon production',
+          'Modular design for scalable hydrogen production',
+          'Advanced safety systems and monitoring',
+          'Integration with existing renewable energy infrastructure'
+        ],
+        technologies: [
+          'PEM Electrolysis', 'Renewable Integration', 'Modular Design', 
+          'Safety Systems', 'Smart Controls', 'Zero Emissions', 
+          'ISO Certified', 'CE Marked'
+        ]
+      },
+      'energy-storage': {
+        title: 'Batteries & Energy Storage',
+        company: 'Powerfrill Technologies',
+        location: 'Global',
+        category: 'Energy Storage',
+        status: 'Available',
+        description: 'High-capacity energy storage solutions that ensure reliable power supply and optimize energy management for modern applications. Our advanced battery systems provide long-lasting performance.',
+        features: [
+          'Lithium-ion technology with 10,000+ cycle life',
+          'Smart energy management and load balancing',
+          'Grid-tie and off-grid compatibility',
+          'Real-time monitoring and remote diagnostics',
+          'Modular design for easy expansion'
+        ],
+        technologies: [
+          'Lithium-ion', 'Smart Management', 'Grid Integration', 
+          'Remote Monitoring', 'Modular Design', 'Long Cycle Life', 
+          'UL Listed', 'FCC Certified'
+        ]
+      },
+      'thermal-generator': {
+        title: 'Solar Thermal Generator',
+        company: 'Powerfrill Technologies',
+        location: 'Global',
+        category: 'Thermal Energy',
+        status: 'Available',
+        description: 'Cutting-edge thermal energy systems that convert solar radiation into usable heat and electricity with maximum efficiency. Our systems provide both thermal and electrical energy output.',
+        features: [
+          'High-temperature solar collectors with 80%+ efficiency',
+          'Dual output: thermal heat and electrical power',
+          'Thermal storage for 24/7 operation',
+          'Industrial and commercial applications',
+          'Low maintenance and long service life'
+        ],
+        technologies: [
+          'Parabolic Collectors', 'Thermal Storage', 'Heat Exchangers', 
+          'Steam Turbines', 'Control Systems', 'High Efficiency', 
+          'ASME Certified', 'ISO 9001'
+        ]
+      },
+      'micro-heliostats': {
+        title: 'Micro Heliostats',
+        company: 'Powerfrill Technologies',
+        location: 'Global',
+        category: 'Solar Tracking',
+        status: 'Available',
+        description: 'Precision solar tracking mirrors that concentrate sunlight for enhanced energy collection and improved solar system performance. Our heliostats provide accurate sun tracking.',
+        features: [
+          'Precision dual-axis solar tracking system',
+          'High-reflectivity mirrors with 95%+ efficiency',
+          'Weather-resistant design for outdoor operation',
+          'Smart control system with GPS positioning',
+          'Modular installation for various applications'
+        ],
+        technologies: [
+          'Dual-axis Tracking', 'High-reflectivity Mirrors', 'GPS Control', 
+          'Weather Resistant', 'Modular Design', 'Smart Controls', 
+          'CE Certified', 'IEC Standards'
+        ]
+      }
+    };
+
+    // Get product ID from URL parameters
+    function getProductId() {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get('id') || 'solar-power';
+    }
+
+    // Load product data
+    function loadProduct() {
+      const productId = getProductId();
+      const product = products[productId];
+      
+      if (!product) {
+        console.error('Product not found:', productId);
+        return;
+      }
+
+      // Update page content
+      document.getElementById('product-title').textContent = product.title;
+      document.getElementById('product-company').textContent = product.company;
+      document.getElementById('product-location').textContent = product.location;
+      document.getElementById('product-category').textContent = product.category;
+      document.getElementById('product-status').textContent = product.status;
+      document.getElementById('product-description').textContent = product.description;
+
+      // Update features
+      const featuresContainer = document.getElementById('product-features');
+      featuresContainer.innerHTML = product.features.map((feature, index) => `
+        <div class="feature-item">
+          <div class="feature-number">${index + 1}</div>
+          <p>${feature}</p>
+        </div>
+      `).join('');
+
+      // Update technologies
+      const technologiesContainer = document.getElementById('product-technologies');
+      technologiesContainer.innerHTML = product.technologies.map(tech => 
+        `<span class="tech-tag">${tech}</span>`
+      ).join('');
+    }
+
+    // Initialize page
+    document.addEventListener('DOMContentLoaded', function() {
+      loadProduct();
+      
+      // Sidebar functionality
+      const menuToggle = document.getElementById('menu-toggle');
+      const sidebar = document.getElementById('sidebar');
+      const closeSidebar = document.getElementById('close-sidebar');
+      const overlayBg = document.getElementById('overlay-bg');
+
+      menuToggle.addEventListener('click', () => {
+        sidebar.classList.add('open');
+        overlayBg.classList.add('active');
+      });
+
+      closeSidebar.addEventListener('click', () => {
+        sidebar.classList.remove('open');
+        overlayBg.classList.remove('active');
+      });
+
+      overlayBg.addEventListener('click', () => {
+        sidebar.classList.remove('open');
+        overlayBg.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
